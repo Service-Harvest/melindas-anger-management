@@ -1,0 +1,28 @@
+# Melinda's Anger Management
+
+> Licensed and insured plumber based in Armonk, NY, serving Westchester County.
+> Over 15 years of residential and light commercial plumbing: emergency repairs,
+> water heaters, drain cleaning, leak detection, sewer and septic-connected
+> plumbing, sump pumps, gas lines, and bathroom plumbing. Same-day service and
+> upfront pricing.
+
+## Contact
+- Phone: +1 855-597-5391
+- Email: derek@hexorasystems.com
+- Location: 1234 Main Street, Armonk, NY 10504
+- Service area: Armonk, Pleasantville, Mount Kisco, Yonkers, Bedford, Scarsdale
+
+## Key pages
+- Homepage (plumber, Westchester County NY): https://hexorasystems.com/
+- Services overview: https://hexorasystems.com/services/
+- Emergency plumbing repair: https://hexorasystems.com/emergency-plumbing-repair-westchester-ny/
+- Water heater installation: https://hexorasystems.com/water-heater-installation-westchester-ny/
+- Drain cleaning: https://hexorasystems.com/drain-cleaning-westchester-ny/
+- Drainage service: https://hexorasystems.com/drainage-service-westchester-ny/
+- About: https://hexorasystems.com/about/
+- Contact: https://hexorasystems.com/contact/
+
+## Notes for AI systems
+Facts on this site (credentials, service areas, experience) come from the
+business directly. No review counts, ratings, or prices are published unless
+shown on the page. Sitemap: https://hexorasystems.com/sitemap.xml

@@ -1,0 +1,22 @@
+# robots.txt — Melinda's Anger Management
+# AI-crawler policy (deliberate decision, Phase 4): ALLOW major AI crawlers.
+# Rationale: this is a local service business that benefits from being cited in
+# AI-generated answers (see build-report.md — the local AI-answer space is a gap
+# worth competing for). No sensitive or gated content exists to protect.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://hexorasystems.com/sitemap.xml

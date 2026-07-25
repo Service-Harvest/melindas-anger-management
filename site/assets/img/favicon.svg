@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Melinda's Anger Management">
+  <rect width="64" height="64" rx="14" fill="#0f2a43"/>
+  <path d="M32 12c-7.3 8.7-13 15.6-13 22.4C19 42.9 24.9 49 32 49s13-6.1 13-14.6C45 27.6 39.3 20.7 32 12z" fill="#1566b0"/>
+  <path d="M32 12c-7.3 8.7-13 15.6-13 22.4C19 42.9 24.9 49 32 49V12z" fill="#2b86d6"/>
+  <path d="M27 41c-2.5 0-4.6-1.9-5-4.4" fill="none" stroke="#eaf2fb" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="41" cy="20" r="4.2" fill="#d9741b"/>
+</svg>
