@@ -98,6 +98,36 @@
 - Review widget and GBP map are placeholders (intake said skip) — clearly marked in
   the HTML for the client to drop real embeds into later.
 
+## Phase 13 — Deploy results
+- **Repo:** https://github.com/Service-Harvest/melindas-anger-management (public, main).
+- **Live URL (working now):** https://service-harvest.github.io/melindas-anger-management/
+- **Workflow:** validate + deploy + IndexNow ping all succeeded (only non-blocking
+  Node-20-deprecation notices from the GitHub actions themselves — a
+  `pipeline-template/.github/workflows/deploy.yml` modernization worth doing later,
+  template-level, NOT done as part of this client build).
+- **Live Lighthouse (homepage):** Performance 100, Accessibility 96, Best Practices 73
+  (third-party GHL embed scripts), SEO 92, Agentic-Browsing 100. LCP 0.78s, FCP 0.39s,
+  CLS 0.018. on_page_instant_pages onpage_score 97.44, canonical resolves to
+  https://hexorasystems.com/ as intended.
+- **DOMAIN CONFLICT — surfaced, then resolved per client decision:**
+  `hexorasystems.com` was already an active GitHub Pages custom domain serving a
+  DIFFERENT site — "Dan's Drains" (`Service-Harvest/dans-drains`), A records already
+  at GitHub Pages. I paused and surfaced this (intake listed it as Melinda's, but it
+  was in use) rather than hijacking. **Client chose to move the domain to Melinda's**
+  (accepting that this takes it from Dan's Drains).
+- **Move executed (DNS already pointed at GitHub — no registrar change needed):**
+  1. Released from `dans-drains`: removed its `site/CNAME` (redeploy) AND cleared its
+     Pages API `cname` to null. Dan's Drains now lives only at its github.io URL.
+  2. Bound `hexorasystems.com` to `melindas-anger-management` (Pages API `cname`) and
+     redeployed so the artifact CNAME re-asserts the claim.
+- **Verified live:** `https://hexorasystems.com/` → 200 serving Melinda's content
+  (title checked); `https://www.hexorasystems.com/` → 301 redirect to apex;
+  `https_enforced: true` (cert provisioned). Canonical/sitemap/OG all reference the
+  apex form, matching the live serving domain.
+- **Canonical form:** apex (`hexorasystems.com`); www redirects to it.
+- IndexNow ping fired successfully from the deploy workflow (workflow log: "Ping
+  IndexNow ✓").
+
 ## Classification of build-time fixes
 All mid-build fixes were **client-specific** (this client's `_build/` generator and
 `/site/` output): the section-class tokens, favicon-logo alt text, alt-band classes,
